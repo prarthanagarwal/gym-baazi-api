@@ -1,15 +1,11 @@
 {
-    "name": "gymbaazi-api",
+    "name": "gymbaazi-site",
     "version": "1.0.0",
     "private": true,
     "type": "module",
-    "description": "Exercise API and website for the GymBaazi iOS app",
+    "description": "Website for the GymBaazi iOS app",
     "scripts": {
-        "start": "vercel dev",
         "test": "node --test test/"
     },
-    "license": "AGPL-3.0-only",
-    "dependencies": {
-        "fuse.js": "^7.0.0"
-    }
+    "license": "AGPL-3.0-only"
 }

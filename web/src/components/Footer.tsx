@@ -12,7 +12,6 @@ export default function Footer() {
           <Link to="/help" className="link">Help</Link>
           <Link to="/privacy" className="link">Privacy</Link>
           <Link to="/terms" className="link">Terms</Link>
-          <a href="/docs" className="link">API</a>
         </nav>
       </div>
       <p className="mt-10 text-base text-steel">© 2026 GymBaazi. All rights reserved.</p>

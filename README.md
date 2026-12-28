@@ -1,34 +1,18 @@
-# GymBaazi API and website
+# GymBaazi website
 
-The exercise API behind the [GymBaazi](https://gymbaazi.app) iPhone app, and the app's website.
-It serves 1,500 exercises with muscles, equipment and instructions; 1,324 of them have a GIF.
-
-- API: `https://gymbaazi.app/api`
-- Reference: [gymbaazi.app/docs](https://gymbaazi.app/docs)
-
-```bash
-curl "https://gymbaazi.app/api/exercises?search=bench%20press&limit=5"
-curl "https://gymbaazi.app/api/exercises/VPPtusI"
-curl "https://gymbaazi.app/api/exercises/muscle/biceps"
-```
+The website of [GymBaazi](https://gymbaazi.app), the no-fuss gym app for iPhone.
 
 ## Work on it
 
 ```bash
-npm ci && npm test            # API
 cd web && npm ci && npm run dev   # website
+npm test                          # plate maths
 ```
 
-| Folder | What it holds |
-|---|---|
-| `api` | One Vercel function per endpoint; `_lib/api.js` holds what they share |
-| `exercisedb_data` | The exercise data |
-| `web` | The website, the GIFs and the API reference |
+Vercel builds and deploys `main` to gymbaazi.app.
 
-Bad input gets a `400`, and errors are never cached. There is no rate limit in the code: requests are
-limited, if at all, by the Cloudflare and Vercel settings.
+The exercise API that versions before 2.0 used was removed in December 2026; it is in this repo's history.
 
 ## License
 
-[AGPL-3.0](LICENSE). Exercise data and media come from
-[ExerciseDB](https://github.com/ExerciseDB/exercisedb-api) (AGPL-3.0). 176 GIFs were missing at the source.
+[AGPL-3.0](LICENSE).

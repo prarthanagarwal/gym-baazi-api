@@ -53,9 +53,8 @@ export default function Privacy() {
             device, and nothing is downloaded from us.
           </p>
           <p>
-            Before version 2.0 the app downloads exercise data (names, descriptions, and GIFs) from our own hosted
-            servers. Like any web request, those downloads reach our hosting providers, Vercel and Cloudflare, with
-            your IP address.
+            Versions before 2.0 downloaded exercise data from our servers. That service is now switched off, so
+            the app no longer contacts us for exercises.
           </p>
         </section>
 
@@ -79,9 +78,7 @@ export default function Privacy() {
         <section>
           <h2>Visits to This Website</h2>
           <p>
-            This website sets no cookies and runs no analytics of its own. Cloudflare Web Analytics counts visits to
-            the API documentation page. It records the page, the link that brought you here, your approximate
-            location, and your browser and device type, uses no cookies, and shows us only totals.
+            This website sets no cookies and runs no analytics.
           </p>
         </section>
 
