@@ -69,10 +69,19 @@ export default function Privacy() {
         </section>
 
         <section>
-          <h2>No Analytics or Tracking</h2>
+          <h2>No Analytics or Tracking in the App</h2>
           <p>
             We do not use any analytics SDKs, crash reporters, or tracking tools within the app.
             Your usage patterns and behaviors are completely private.
+          </p>
+        </section>
+
+        <section>
+          <h2>Visits to This Website</h2>
+          <p>
+            This website counts visits with Vercel Web Analytics and Cloudflare Web Analytics. They record the page,
+            the link that brought you here, your approximate location, and your browser and device type. They use no
+            cookies, and we only see totals, never who you are.
           </p>
         </section>
 

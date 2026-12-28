@@ -3,20 +3,12 @@ import { Link, Route, Routes, useLocation } from 'react-router-dom';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import Page from './components/Page';
+import { notFound, pages } from './lib/pages';
 import { paint } from './lib/plates';
 import Home from './pages/Home';
 import Terms from './pages/Terms';
 import Privacy from './pages/Privacy';
 import Help from './pages/Help';
-
-const homeTitle = 'GymBaazi: your no fuss gym buddy';
-const titles: Record<string, string> = {
-  '/': homeTitle,
-  '/terms': 'Terms of Service | GymBaazi',
-  '/privacy': 'Privacy Policy | GymBaazi',
-  '/help': 'Help Center | GymBaazi',
-  '/contact': 'Contact | GymBaazi',
-};
 
 function NotFound() {
   return (
@@ -30,7 +22,9 @@ function App() {
   const { pathname, hash, key } = useLocation();
 
   useEffect(() => {
-    document.title = titles[pathname.replace(/(.)\/$/, '$1')] ?? 'Page not found | GymBaazi';
+    const { title, description } = pages[pathname.replace(/(.)\/$/, '$1')] ?? notFound;
+    document.title = title;
+    document.querySelector('meta[name="description"]')!.setAttribute('content', description);
     const section = hash && document.getElementById(hash.slice(1));
     if (section) section.scrollIntoView();
     else window.scrollTo({ top: 0, behavior: 'instant' });

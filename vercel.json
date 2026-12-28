@@ -41,6 +41,6 @@
     ],
     "rewrites": [
         { "source": "/docs", "destination": "/docs.html" },
-        { "source": "/(terms|privacy|help|contact)", "destination": "/index.html" }
+        { "source": "/:page(terms|privacy|help|contact)", "destination": "/:page.html" }
     ]
 }

@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="pad floor relative z-[2] overflow-hidden pt-16">
       <div className="flex flex-wrap items-center justify-between gap-x-16 gap-y-8">
         <div className="flex items-center gap-4">
-          <img src="/logo.webp" alt="" width="64" height="64" className="rounded-[15px]" />
+          <img src="/logo.webp" alt="GymBaazi logo" width="64" height="64" className="rounded-[15px]" />
           <p className="text-xl font-semibold">your no fuss gym buddy</p>
         </div>
         <nav aria-label="Footer" className="flex flex-wrap gap-x-8 gap-y-4 font-semibold">

@@ -113,6 +113,35 @@
     box-shadow: 0 1.1rem 1.8rem rgb(0 0 0 / 0.42);
   }
 
+  /* Before the script has arrived. It waits a moment, so a fast load never shows it. */
+  .loading {
+    @apply big grid min-h-svh place-content-center justify-items-center gap-5 text-xl;
+    animation: appear 0.3s 0.4s backwards;
+  }
+
+  .loading::before {
+    content: '';
+    width: 7rem;
+    aspect-ratio: 1;
+    border: 0.45rem solid rgb(255 255 255 / 0.16);
+    border-top-color: #ffc61a;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, #141518 0 16%, #c6cad1 17% 36%, #b62420 37% 64%, #db2c27 65%);
+    animation: turn 1s linear infinite;
+  }
+
+  @keyframes appear {
+    from {
+      opacity: 0;
+    }
+  }
+
+  @keyframes turn {
+    to {
+      rotate: 1turn;
+    }
+  }
+
   /* One point of the app's bar drawing, which is 128 points high */
   .bar {
     --u: clamp(1.65px, min(0.42vw, 0.33svh), 4px);
@@ -135,7 +164,8 @@
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .bar > * {
+    .bar > *,
+    .loading::before {
       animation: none;
     }
   }
