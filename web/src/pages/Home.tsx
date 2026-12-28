@@ -74,7 +74,7 @@ const Home: React.FC = () => {
                             </div>
                             <h3 className="text-2xl font-bold mb-3">Focus Dashboard</h3>
                             <p className="text-light-text/70 dark:text-dark-text/70 leading-relaxed">
-                                Start strong with a snapshot of your day; current streak, today's scheduled workout, and daily motivation.
+                                See today's workout as a big weight plate, with your week and your streak above it. Press Start and lift.
                             </p>
                         </div>
 
