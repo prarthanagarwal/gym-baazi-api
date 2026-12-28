@@ -3,3 +3,6 @@
 /ui-screens
 .DS_Store
 .env*
+/.impeccable/mocks
+/.impeccable/questions
+/.impeccable/review

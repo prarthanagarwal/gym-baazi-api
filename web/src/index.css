@@ -2,8 +2,141 @@
 @tailwind components;
 @tailwind utilities;
 
+@font-face {
+  font-family: Archivo;
+  src: url(/assets/archivo.woff2) format('woff2');
+  font-weight: 500 900;
+  font-stretch: 100% 125%;
+  font-display: swap;
+}
+
 @layer base {
-    body {
-        @apply font-sans antialiased text-light-text bg-light-background dark:text-dark-text dark:bg-dark-background transition-colors duration-300;
+  html {
+    scrollbar-color: #8a909b #1c1d21;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-ink font-sans text-lg font-medium text-white antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply big text-balance;
+  }
+
+  ::selection {
+    @apply bg-yellow text-ink;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--ring, #fff);
+    outline-offset: 4px;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
     }
+  }
+}
+
+@layer components {
+  /* The app's widest, heaviest letters */
+  .big {
+    font-weight: 900;
+    font-stretch: 125%;
+    letter-spacing: -0.02em;
+    line-height: 1;
+  }
+
+  .pad {
+    padding-inline: clamp(1.25rem, 4vw, 4rem);
+  }
+
+  .floor {
+    --ring: #ffc61a;
+    background: #1c1d21 url(./assets/floor.svg);
+  }
+
+  .floor-light {
+    --ring: #141518;
+    background:
+      linear-gradient(rgb(218 221 226 / 0.45) 0 0),
+      #dadde2 url(./assets/floor.svg);
+    @apply text-ink;
+  }
+
+  .button {
+    @apply big inline-flex min-h-14 items-center justify-center rounded-[26px] px-7 text-xl transition-colors duration-150 active:translate-y-px;
+  }
+
+  .button-now {
+    @apply button bg-yellow text-ink hover:bg-[#ffd75a];
+  }
+
+  .button-dark {
+    @apply button bg-ink text-white hover:bg-raised;
+  }
+
+  .prose {
+    @apply max-w-[80ch] rounded-[28px] bg-white px-6 py-8 lg:p-12;
+  }
+
+  .prose h2 {
+    @apply mb-3 mt-12 text-2xl lg:text-3xl;
+  }
+
+  .prose section:first-child h2 {
+    @apply mt-0;
+  }
+
+  .prose p,
+  .prose ul {
+    @apply mt-3 leading-relaxed;
+  }
+
+  .prose ul {
+    @apply list-disc space-y-2 pl-6;
+  }
+
+  .prose a {
+    @apply link font-bold;
+  }
+
+  .link {
+    @apply underline decoration-2 underline-offset-4 hover:decoration-4;
+  }
+
+  .plate-shadow {
+    box-shadow: 0 1.1rem 1.8rem rgb(0 0 0 / 0.42);
+  }
+
+  /* One point of the app's bar drawing, which is 128 points high */
+  .bar {
+    --u: clamp(1.65px, min(0.42vw, 0.33svh), 4px);
+  }
+
+  @media (min-width: 1024px) {
+    .bar {
+      --u: min(0.21vw, 0.33svh);
+    }
+  }
+
+  .bar > * {
+    animation: load 0.55s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  }
+
+  @keyframes load {
+    from {
+      transform: translateX(70vw);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .bar > * {
+      animation: none;
+    }
+  }
 }

@@ -1,0 +1,482 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-28T17:25:28+00:00",
+  "title": "Design System: GymBaazi",
+  "extensions": {
+    "colorMeta": {
+      "red": {
+        "role": "secondary",
+        "displayName": "Plate Red",
+        "canonical": "#DB2C27",
+        "tonalRamp": [
+          "#210000",
+          "#4E0001",
+          "#800407",
+          "#B9000A",
+          "#E53830",
+          "#FE7466",
+          "#FEB4A9",
+          "#FFE9E5"
+        ]
+      },
+      "blue": {
+        "role": "secondary",
+        "displayName": "Plate Blue",
+        "canonical": "#1C62D6",
+        "tonalRamp": [
+          "#00062D",
+          "#001F5A",
+          "#013A93",
+          "#1058CB",
+          "#377CF2",
+          "#6FA4FE",
+          "#ABCAFE",
+          "#E6EFFF"
+        ]
+      },
+      "green": {
+        "role": "secondary",
+        "displayName": "Plate Green",
+        "canonical": "#118549",
+        "tonalRamp": [
+          "#001004",
+          "#002E15",
+          "#015028",
+          "#08743E",
+          "#30995B",
+          "#59BD7D",
+          "#9DDAAF",
+          "#E2F4E6"
+        ]
+      },
+      "purple": {
+        "role": "secondary",
+        "displayName": "Plate Purple",
+        "canonical": "#7A3FC4",
+        "tonalRamp": [
+          "#120028",
+          "#32005E",
+          "#550798",
+          "#7539BE",
+          "#965EE5",
+          "#B68AFD",
+          "#D2BCFE",
+          "#F1EBFF"
+        ]
+      },
+      "orange": {
+        "role": "tertiary",
+        "displayName": "Plate Orange",
+        "canonical": "#C44F0A",
+        "tonalRamp": [
+          "#1C0300",
+          "#431400",
+          "#6F2902",
+          "#9F3F09",
+          "#CF591C",
+          "#F77E46",
+          "#FFB597",
+          "#FEE9E1"
+        ]
+      },
+      "teal": {
+        "role": "tertiary",
+        "displayName": "Plate Teal",
+        "canonical": "#0B7A85",
+        "tonalRamp": [
+          "#000E11",
+          "#002B30",
+          "#024B53",
+          "#0C6E78",
+          "#31919C",
+          "#59B5C0",
+          "#9DD5DC",
+          "#E2F2F4"
+        ]
+      },
+      "yellow": {
+        "role": "primary",
+        "displayName": "Tap Yellow",
+        "canonical": "#FFC61A",
+        "tonalRamp": [
+          "#120A00",
+          "#302300",
+          "#533F03",
+          "#7A5C01",
+          "#A27C05",
+          "#CC9E0F",
+          "#E9C570",
+          "#F8EED5"
+        ]
+      },
+      "yellow-hover": {
+        "role": "primary",
+        "displayName": "Tap Yellow, hover",
+        "canonical": "#FFD75A",
+        "tonalRamp": [
+          "#110A00",
+          "#2F2400",
+          "#514001",
+          "#765E08",
+          "#9D7F10",
+          "#C7A001",
+          "#E0C77E",
+          "#F6EED9"
+        ]
+      },
+      "floor": {
+        "role": "neutral",
+        "displayName": "Dark Floor",
+        "canonical": "#1C1D21",
+        "tonalRamp": [
+          "#0B0B0D",
+          "#242528",
+          "#414246",
+          "#606166",
+          "#818287",
+          "#A3A5AA",
+          "#C8C9CC",
+          "#EEEEEF"
+        ]
+      },
+      "floor-light": {
+        "role": "neutral",
+        "displayName": "Light Floor",
+        "canonical": "#DADDE2",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#232528",
+          "#404246",
+          "#5F6166",
+          "#808287",
+          "#A2A5AA",
+          "#C7C9CC",
+          "#EEEEEF"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#141518",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#242527",
+          "#414245",
+          "#606165",
+          "#818286",
+          "#A3A5A9",
+          "#C8C9CC",
+          "#EEEEEF"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Card",
+        "canonical": "#2B2D34",
+        "tonalRamp": [
+          "#0A0B0E",
+          "#23252A",
+          "#404249",
+          "#5F6169",
+          "#80828A",
+          "#A2A5AD",
+          "#C7C9CF",
+          "#EEEEF0"
+        ]
+      },
+      "raised": {
+        "role": "neutral",
+        "displayName": "Raised",
+        "canonical": "#41444E",
+        "tonalRamp": [
+          "#0A0B0E",
+          "#23252C",
+          "#3F424C",
+          "#5E616B",
+          "#7E828D",
+          "#A1A5B0",
+          "#C6C9D1",
+          "#EDEEF1"
+        ]
+      },
+      "steel": {
+        "role": "neutral",
+        "displayName": "Steel",
+        "canonical": "#C6CAD1",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#232529",
+          "#3F4248",
+          "#5E6167",
+          "#7F8289",
+          "#A1A5AC",
+          "#C7C9CE",
+          "#EEEEF0"
+        ]
+      },
+      "steel-dark": {
+        "role": "neutral",
+        "displayName": "Dark Steel",
+        "canonical": "#8A909B",
+        "tonalRamp": [
+          "#090B0E",
+          "#22252C",
+          "#3D424C",
+          "#5C616C",
+          "#7D838D",
+          "#9FA5B1",
+          "#C5C9D1",
+          "#EDEEF1"
+        ]
+      },
+      "chalk": {
+        "role": "neutral",
+        "displayName": "Chalk",
+        "canonical": "#F4F3EE",
+        "tonalRamp": [
+          "#0B0B0A",
+          "#262522",
+          "#43423E",
+          "#62615D",
+          "#83827E",
+          "#A6A5A0",
+          "#CAC9C6",
+          "#EFEEED"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The home page heading only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section and page headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Headings in long text, and the wordmark."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Button labels."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The short text under a heading."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All other text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Navigation, day names, weight chips and picker options."
+      }
+    },
+    "shadows": [
+      {
+        "name": "plate",
+        "value": "0 1.1rem 1.8rem rgb(0 0 0 / 0.42)",
+        "purpose": "The rolling plate and large decorative plates."
+      },
+      {
+        "name": "device",
+        "value": "0 1.6rem 3rem rgb(0 0 0 / 0.45)",
+        "purpose": "The phone and the video frame."
+      }
+    ],
+    "motion": [
+      {
+        "name": "plate-roll",
+        "value": "scroll-linked; t = w * w * (3 - 2 * w), w = clamp((way - 0.2) / 0.6)",
+        "purpose": "The plate rolls between sections. Off with reduced motion."
+      },
+      {
+        "name": "bar-load",
+        "value": "0.55s cubic-bezier(0.16, 1, 0.3, 1), 90ms apart",
+        "purpose": "Plates slide onto the bar. Off with reduced motion."
+      },
+      {
+        "name": "plate-color",
+        "value": "0.3s",
+        "purpose": "A plate changes color."
+      },
+      {
+        "name": "rest-ring",
+        "value": "1s linear",
+        "purpose": "The rest ring runs down with the clock."
+      },
+      {
+        "name": "button-color",
+        "value": "0.15s",
+        "purpose": "Button hover."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Next Tap Button",
+      "kind": "button",
+      "refersTo": "button-now",
+      "description": "The next step. One idea per section.",
+      "html": "<button type=\"button\" class=\"ds-now\">Get the app</button>",
+      "css": ".ds-now{font-family:Archivo,sans-serif;font-weight:900;font-stretch:125%;letter-spacing:-.02em;display:inline-flex;min-height:56px;align-items:center;justify-content:center;border:0;border-radius:26px;padding:0 28px;font-size:20px;line-height:28px;background:#FFC61A;color:#141518;cursor:pointer;transition:background-color .15s}.ds-now:hover{background:#FFD75A}.ds-now:active{transform:translateY(1px)}.ds-now:focus-visible{outline:3px solid #fff;outline-offset:4px}"
+    },
+    {
+      "name": "Dark Button",
+      "kind": "button",
+      "refersTo": "button-dark",
+      "description": "Other actions, and the main button on yellow.",
+      "html": "<button type=\"button\" class=\"ds-dark\">Restart</button>",
+      "css": ".ds-dark{font-family:Archivo,sans-serif;font-weight:900;font-stretch:125%;letter-spacing:-.02em;display:inline-flex;min-height:56px;align-items:center;justify-content:center;border:0;border-radius:26px;padding:0 28px;font-size:20px;line-height:28px;background:#141518;color:#fff;cursor:pointer;transition:background-color .15s}.ds-dark:hover{background:#41444E}.ds-dark:active{transform:translateY(1px)}.ds-dark:focus-visible{outline:3px solid #fff;outline-offset:4px}"
+    },
+    {
+      "name": "Plate",
+      "kind": "custom",
+      "description": "The app's bumper plate on its 400-point square, with words on the rim.",
+      "html": "<svg class=\"ds-plate\" viewBox=\"0 0 400 400\" aria-hidden=\"true\"><circle cx=\"200\" cy=\"200\" r=\"199\" fill=\"#DB2C27\"/><g fill=\"none\"><circle cx=\"200\" cy=\"200\" r=\"194\" stroke=\"#fff\" stroke-opacity=\".28\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"200\" r=\"122\" fill=\"#000\" fill-opacity=\".16\" stroke=\"#000\" stroke-opacity=\".28\" stroke-width=\"4\"/><path d=\"M257.6 120.7A98 98 0 0 1 297.5 189.8M239.9 289.5A98 98 0 0 1 160.1 289.5M102.5 189.8A98 98 0 0 1 142.4 120.7\" stroke=\"#000\" stroke-opacity=\".5\" stroke-width=\"22\" stroke-linecap=\"round\"/></g><circle cx=\"200\" cy=\"200\" r=\"62\" fill=\"#C6CAD1\" stroke=\"#000\" stroke-opacity=\".35\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"200\" r=\"54\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".6\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"200\" r=\"26\" fill=\"#141518\"/><path id=\"ds-t\" d=\"M59.5 200A140.5 140.5 0 0 1 340.5 200\" fill=\"none\"/><path id=\"ds-b\" d=\"M32.2 200A167.8 167.8 0 0 0 367.8 200\" fill=\"none\"/><g class=\"ds-plate-words\" fill=\"#fff\" text-anchor=\"middle\"><text font-size=\"50\"><textPath href=\"#ds-t\" startOffset=\"50%\">PUSH DAY</textPath></text><text font-size=\"28\"><textPath href=\"#ds-b\" startOffset=\"50%\">5 LIFTS, 45 MIN</textPath></text></g></svg>",
+      "css": ".ds-plate{display:block;width:240px;height:240px;overflow:visible;border-radius:50%;box-shadow:0 1.1rem 1.8rem rgb(0 0 0 / .42)}.ds-plate-words{font-family:Archivo,sans-serif;font-weight:900;font-stretch:125%;letter-spacing:-.02em;}"
+    },
+    {
+      "name": "Weight Chips",
+      "kind": "chip",
+      "refersTo": "weight-chip",
+      "description": "The plates on one side of the bar, each in its own color.",
+      "html": "<div class=\"ds-chips\"><span style=\"background:#DB2C27\">25</span><span class=\"ds-chip-ink\" style=\"background:#FFC61A\">15</span><span style=\"background:#DB2C27\">2.5</span></div>",
+      "css": ".ds-chips{font-family:Archivo,sans-serif;font-size:18px;line-height:28px;font-weight:700;display:flex;gap:8px;color:#fff}.ds-chips span{border:2px solid rgb(0 0 0 / .3);border-radius:9999px;padding:6px 16px}.ds-chips .ds-chip-ink{color:#141518}"
+    },
+    {
+      "name": "Rest Card",
+      "kind": "card",
+      "refersTo": "card-ink",
+      "description": "A live value on a plate color.",
+      "html": "<div class=\"ds-rest\"><svg class=\"ds-plate\" viewBox=\"0 0 400 400\" aria-hidden=\"true\"><circle cx=\"200\" cy=\"200\" r=\"199\" fill=\"#118549\"/><g fill=\"none\"><circle cx=\"200\" cy=\"200\" r=\"194\" stroke=\"#fff\" stroke-opacity=\".28\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"200\" r=\"122\" fill=\"#000\" fill-opacity=\".16\" stroke=\"#000\" stroke-opacity=\".28\" stroke-width=\"4\"/><path d=\"M257.6 120.7A98 98 0 0 1 297.5 189.8M239.9 289.5A98 98 0 0 1 160.1 289.5M102.5 189.8A98 98 0 0 1 142.4 120.7\" stroke=\"#000\" stroke-opacity=\".5\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"200\" r=\"190\" stroke=\"#000\" stroke-opacity=\".35\" stroke-width=\"16\"/><circle cx=\"200\" cy=\"200\" r=\"190\" stroke=\"#FFC61A\" stroke-width=\"16\" stroke-linecap=\"round\" transform=\"rotate(-90 200 200)\" pathLength=\"1\" stroke-dasharray=\".75 1\"/></g><circle cx=\"200\" cy=\"200\" r=\"62\" fill=\"#C6CAD1\" stroke=\"#000\" stroke-opacity=\".35\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"200\" r=\"54\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".6\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"200\" r=\"26\" fill=\"#141518\"/></svg><div><p class=\"ds-rest-time\">1:30</p><p class=\"ds-rest-next\">Set 2: 105 kg for 10</p></div></div>",
+      "css": ".ds-rest{font-family:Archivo,sans-serif;font-size:18px;line-height:28px;display:flex;align-items:center;gap:20px;max-width:448px;border-radius:28px;background:#141518;color:#fff;padding:16px 24px 16px 16px}.ds-rest .ds-plate{width:80px;height:80px;flex-shrink:0;box-shadow:none}.ds-rest p{margin:0}.ds-rest .ds-rest-time{font-family:Archivo,sans-serif;font-weight:900;font-stretch:125%;letter-spacing:-.02em;font-size:48px;line-height:1;font-variant-numeric:tabular-nums}.ds-rest .ds-rest-next{margin-top:4px;font-weight:600}"
+    },
+    {
+      "name": "Text Card",
+      "kind": "card",
+      "refersTo": "card-text",
+      "description": "Long text on light floor.",
+      "html": "<div class=\"ds-text\"><h2>Your Privacy Matters</h2><p>Your workouts are stored on your device, and the app works without a connection.</p></div>",
+      "css": ".ds-text{font-family:Archivo,sans-serif;font-size:18px;line-height:28px;font-weight:500;max-width:80ch;border-radius:28px;background:#fff;color:#141518;padding:32px 24px}.ds-text h2{font-family:Archivo,sans-serif;font-weight:900;font-stretch:125%;letter-spacing:-.02em;font-size:24px;line-height:32px;margin:0 0 12px}.ds-text p{margin:12px 0 0;line-height:1.625}@media(min-width:1024px){.ds-text{padding:48px}.ds-text h2{font-size:30px;line-height:36px}}"
+    },
+    {
+      "name": "Day Picker",
+      "kind": "custom",
+      "description": "Training days are rings in the workout's color. Rest days are dots.",
+      "html": "<div class=\"ds-days\" role=\"group\" aria-label=\"Day\"><span class=\"ds-day ds-day-rest\">Sun<i></i></span><button type=\"button\" class=\"ds-day\" aria-pressed=\"true\" style=\"--c:#DB2C27\">Mon<i></i></button><button type=\"button\" class=\"ds-day\" aria-pressed=\"false\" style=\"--c:#1C62D6\">Tue<i></i></button><span class=\"ds-day ds-day-rest\">Wed<i></i></span><button type=\"button\" class=\"ds-day\" aria-pressed=\"false\" style=\"--c:#118549\">Thu<i></i></button></div>",
+      "css": ".ds-days{font-family:Archivo,sans-serif;font-size:18px;line-height:28px;display:flex;gap:20px;border-radius:28px;background:#1C1D21;padding:16px}.ds-day{font:inherit;font-weight:600;display:grid;min-width:44px;justify-items:center;gap:8px;border:0;border-radius:12px;background:none;color:#fff;padding:4px 0}button.ds-day{cursor:pointer}.ds-day i{box-sizing:border-box;width:40px;height:40px;border-radius:50%;border:4px solid var(--c);background:#1C1D21;transition:background-color .15s}.ds-day:hover i{background:#41444E}.ds-day[aria-pressed=true] i{background:var(--c);box-shadow:0 0 0 4px #FFC61A}.ds-day:focus-visible{outline:3px solid #FFC61A;outline-offset:4px}.ds-day-rest{color:#C6CAD1;font-weight:500}.ds-day-rest i,.ds-day-rest:hover i{width:8px;height:8px;margin:16px;border:0;background:#8A909B}"
+    },
+    {
+      "name": "Color Picker",
+      "kind": "custom",
+      "description": "Six small plates in a dark tray. The selected one sits on chalk.",
+      "html": "<div class=\"ds-colors\" role=\"group\" aria-label=\"Color\"><button type=\"button\" aria-label=\"Red\" aria-pressed=\"true\"><i style=\"background:#DB2C27\"></i></button><button type=\"button\" aria-label=\"Blue\" aria-pressed=\"false\"><i style=\"background:#1C62D6\"></i></button><button type=\"button\" aria-label=\"Green\" aria-pressed=\"false\"><i style=\"background:#118549\"></i></button><button type=\"button\" aria-label=\"Purple\" aria-pressed=\"false\"><i style=\"background:#7A3FC4\"></i></button><button type=\"button\" aria-label=\"Orange\" aria-pressed=\"false\"><i style=\"background:#C44F0A\"></i></button><button type=\"button\" aria-label=\"Teal\" aria-pressed=\"false\"><i style=\"background:#0B7A85\"></i></button></div>",
+      "css": ".ds-colors{display:flex;width:fit-content;gap:8px;border-radius:28px;background:#2B2D34;padding:8px}.ds-colors button{display:grid;width:48px;height:48px;place-items:center;border:0;border-radius:20px;background:none;padding:0;cursor:pointer}.ds-colors button:hover{background:#41444E}.ds-colors button[aria-pressed=true]{background:#F4F3EE}.ds-colors button:focus-visible{outline:3px solid #FFC61A;outline-offset:4px}.ds-colors i{display:grid;width:32px;height:32px;place-items:center;border-radius:50%}.ds-colors i::after{content:'';width:12px;height:12px;border-radius:50%;background:#C6CAD1}"
+    },
+    {
+      "name": "Two-way Switch",
+      "kind": "custom",
+      "refersTo": "segmented",
+      "description": "Pick one of two.",
+      "html": "<div class=\"ds-switch\" role=\"group\" aria-label=\"Body\"><button type=\"button\" aria-pressed=\"true\">Male</button><button type=\"button\" aria-pressed=\"false\">Female</button></div>",
+      "css": ".ds-switch{display:flex;max-width:448px;border-radius:26px;background:#41444E;padding:6px}.ds-switch button{font-family:Archivo,sans-serif;font-size:18px;line-height:28px;font-weight:700;min-height:44px;min-width:120px;flex:1;border:0;border-radius:20px;background:none;color:#fff;cursor:pointer}.ds-switch button:hover{background:rgb(255 255 255 / .1)}.ds-switch button[aria-pressed=true]{background:#F4F3EE;color:#141518}.ds-switch button:focus-visible{outline:3px solid #FFC61A;outline-offset:4px}"
+    },
+    {
+      "name": "Header",
+      "kind": "nav",
+      "description": "Lies over the first section and scrolls away with it. Below 768px only Help stays.",
+      "html": "<header class=\"ds-head\"><a class=\"ds-head-name\" href=\"#\">GymBaazi</a><nav aria-label=\"Main\"><a class=\"ds-head-section\" href=\"#\">Plan</a><a class=\"ds-head-section\" href=\"#\">Lift</a><a class=\"ds-head-section\" href=\"#\">Form</a><a class=\"ds-head-section\" href=\"#\">Progress</a><a href=\"#\">Help</a></nav></header>",
+      "css": ".ds-head{font-family:Archivo,sans-serif;font-size:18px;line-height:28px;font-weight:600;display:flex;align-items:center;gap:32px;background:#DB2C27;color:#fff;padding:24px clamp(1.25rem,4vw,4rem)}.ds-head a{color:inherit;text-decoration:none}.ds-head .ds-head-name{font-family:Archivo,sans-serif;font-weight:900;font-stretch:125%;letter-spacing:-.02em;margin-right:auto;font-size:24px;line-height:32px}.ds-head nav{display:flex;gap:32px}.ds-head nav a{text-decoration:underline 2px transparent;text-underline-offset:4px}.ds-head nav a:hover{text-decoration-color:currentColor;text-decoration-thickness:4px}.ds-head a:focus-visible{outline:3px solid #fff;outline-offset:4px}@media(max-width:767px){.ds-head .ds-head-section{display:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "One Bumper Plate",
+    "overview": "The look comes from the iOS app, where it is called \"Plates\" (`Plates.swift` in the app repository). The site follows the app, not the other way round. A workout is a colored gym plate, a finished day is a plate in a calendar, and a weight is the plates on a bar.\n\nPlate colors fill whole sections, with speckled gym floor between them. Each section has one big object and a few words. Sections show working parts of the app: pick a color, change a weight, watch the rest timer.\n\nThe owner rejected neutral gray with one accent color, and any bear.",
+    "keyCharacteristics": [
+      "Whole sections in one solid plate color, or on speckled floor.",
+      "One bumper plate that rolls down the home page.",
+      "Very wide, very heavy headings and numbers.",
+      "Yellow for the next tap.",
+      "Big rounded cards and buttons."
+    ],
+    "rules": [
+      {
+        "name": "The Next Tap Rule",
+        "body": "A yellow button is the next thing to tap. Other yellow is limited to: the 15 kg plate, the ring around today or the selected day, the rest ring, focus outlines on dark floor, selected text, floor specks, and the last section, which is all yellow with an ink button.",
+        "section": "colors"
+      },
+      {
+        "name": "The Same Color Rule",
+        "body": "A workout keeps its color everywhere. Change Monday's color in the Plan section and the calendar changes too.",
+        "section": "colors"
+      },
+      {
+        "name": "The White on Color Rule",
+        "body": "Text on red, blue, green and purple is white. Text on yellow, chalk, steel and light floor is ink. Steel text is for dark floor only; on plate colors its contrast is too low (2.9:1 on red and green).",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Voices Rule",
+        "body": "Weight 900 at 125% width is for headings, numbers, button labels and words on a plate. Weight 500 to 700 at 100% width is for text.",
+        "section": "typography"
+      },
+      {
+        "name": "The Plate Capitals Rule",
+        "body": "Only words printed on a plate are in capitals. Headings and buttons use sentence case.",
+        "section": "typography"
+      },
+      {
+        "name": "The Objects Only Rule",
+        "body": "Give a shadow to a thing, such as a plate or a phone. Do not give one to a card, a button or a section.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do check the app first. When the app's Plates look changes, change the site to match.",
+      "Do fill a whole section with one plate color, or use the floor.",
+      "Do put long text in a white card on light floor.",
+      "Do draw every plate with the shared plate component.",
+      "Do give each section its own still plate for reduced motion."
+    ],
+    "donts": [
+      "Don't use neutral gray with one accent color. The owner rejected it.",
+      "Don't use a bear anywhere.",
+      "Don't make a button yellow unless it is the next tap.",
+      "Don't add a second typeface.",
+      "Don't add another large scroll effect beside the rolling plate."
+    ]
+  }
+}
