@@ -96,7 +96,7 @@ export default function Home() {
           alt="The GymBaazi app on Monday: a red Push Day plate with a yellow Start button in the middle"
           width="780"
           height="1695"
-          className="relative z-[2] -mb-24 mt-12 w-[62vw] max-w-80 -rotate-6 self-center rounded-[14%/6.5%] border-[0.55rem] border-black shadow-[0_1.6rem_3rem_rgb(0_0_0/0.45)] outline outline-2 outline-raised lg:absolute lg:right-[11vw] lg:top-28 lg:m-0 lg:w-[30vw] lg:max-w-[27rem]"
+          className="relative z-[2] -mb-24 mt-12 w-[62vw] max-w-80 -rotate-6 self-center rounded-[14%/6.5%] border-[0.55rem] border-black bg-floor shadow-[0_1.6rem_3rem_rgb(0_0_0/0.45)] outline outline-2 outline-raised lg:absolute lg:right-[11vw] lg:top-28 lg:m-0 lg:w-[30vw] lg:max-w-[27rem]"
         />
       </section>
 
