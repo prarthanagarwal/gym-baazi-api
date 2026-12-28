@@ -9,10 +9,6 @@ const site = 'https://gymbaazi.app'
 const pageFiles: Plugin = {
   name: 'page-files',
   apply: 'build',
-  transformIndexHtml: () => [
-    // Vercel serves this once Web Analytics is on for the project.
-    { tag: 'script', attrs: { defer: true, src: '/_vercel/insights/script.js' }, injectTo: 'head' },
-  ],
   writeBundle({ dir }, bundle) {
     const index = bundle['index.html']
     const html = index?.type === 'asset' ? String(index.source) : ''

@@ -79,9 +79,9 @@ export default function Privacy() {
         <section>
           <h2>Visits to This Website</h2>
           <p>
-            This website counts visits with Vercel Web Analytics and Cloudflare Web Analytics. They record the page,
-            the link that brought you here, your approximate location, and your browser and device type. They use no
-            cookies, and we only see totals, never who you are.
+            This website sets no cookies and runs no analytics of its own. Cloudflare Web Analytics counts visits to
+            the API documentation page. It records the page, the link that brought you here, your approximate
+            location, and your browser and device type, uses no cookies, and shows us only totals.
           </p>
         </section>
 
