@@ -115,9 +115,9 @@ export const Card = ({
         >
             <img
                 src={card.src}
-                alt={`${card.title} screen in the GymBaazi app`}
+                alt={`GymBaazi app: ${card.title}`}
                 width={350}
-                height={800}
+                height={760}
                 className="h-full w-auto object-contain rounded-[2rem] mx-auto"
             />
         </div>
