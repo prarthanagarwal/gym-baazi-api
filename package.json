@@ -1,22 +1,15 @@
 {
     "name": "gymbaazi-api",
     "version": "1.0.0",
-    "description": "Self-hosted ExerciseDB API for GymBaazi iOS app",
-    "main": "api/exercises.js",
+    "private": true,
+    "type": "module",
+    "description": "Exercise API and website for the GymBaazi iOS app",
     "scripts": {
         "start": "vercel dev",
-        "deploy": "vercel --prod"
+        "test": "node --test test/"
     },
-    "keywords": [
-        "exercise",
-        "fitness",
-        "api",
-        "gymbaazi"
-    ],
-    "author": "GymBaazi",
-    "license": "MIT",
+    "license": "AGPL-3.0-only",
     "dependencies": {
         "fuse.js": "^7.0.0"
-    },
-    "devDependencies": {}
+    }
 }

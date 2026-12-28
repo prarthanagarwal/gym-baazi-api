@@ -4,7 +4,7 @@ const Terms: React.FC = () => {
     return (
         <div className="min-h-screen pt-32 pb-20 px-6 max-w-3xl mx-auto">
             <h1 className="text-3xl md:text-4xl font-bold mb-4">Terms of Service</h1>
-            <p className="text-base text-light-text/60 dark:text-dark-text/60 mb-8">Last updated: 8th January, 2026</p>
+            <p className="text-base text-light-text/60 dark:text-dark-text/60 mb-8">Last updated: 28th December, 2026</p>
 
             <div className="space-y-8 text-light-text/80 dark:text-dark-text/80">
                 <section>
@@ -52,13 +52,23 @@ const Terms: React.FC = () => {
                 <section>
                     <h2 className="text-xl font-semibold mb-3 text-light-text dark:text-dark-text">5. No Account Required</h2>
                     <p className="leading-relaxed">
-                        GymBaazi does not require account creation or login. There are no usernames, passwords,
-                        or authentication systems. The app works entirely offline after initial exercise data is cached.
+                        GymBaazi does not require account creation or login. There are no passwords or authentication systems.
+                        The app works entirely offline after initial exercise data is cached.
                     </p>
                 </section>
 
                 <section>
-                    <h2 className="text-xl font-semibold mb-3 text-light-text dark:text-dark-text">6. Updates and Changes</h2>
+                    <h2 className="text-xl font-semibold mb-3 text-light-text dark:text-dark-text">6. The Streak List</h2>
+                    <p className="leading-relaxed">
+                        Joining the streak list in Friends is optional, and the name you pick is shown to everyone using the app.
+                        Do not use a name that is hateful, sexual, threatening, or someone else's, or that advertises something.
+                        We do not tolerate abuse: we take such names down and may remove the person who used them. You can report
+                        or block anyone from the menu next to their name.
+                    </p>
+                </section>
+
+                <section>
+                    <h2 className="text-xl font-semibold mb-3 text-light-text dark:text-dark-text">7. Updates and Changes</h2>
                     <p className="leading-relaxed">
                         We may update these terms from time to time. Continued use of the app after changes
                         constitutes acceptance of the new terms. We recommend checking this page periodically.
@@ -66,7 +76,7 @@ const Terms: React.FC = () => {
                 </section>
 
                 <section>
-                    <h2 className="text-xl font-semibold mb-3 text-light-text dark:text-dark-text">7. Limitation of Liability</h2>
+                    <h2 className="text-xl font-semibold mb-3 text-light-text dark:text-dark-text">8. Limitation of Liability</h2>
                     <p className="leading-relaxed">
                         GymBaazi is provided "as is" without warranties of any kind. We are not liable for any
                         data loss, device issues, or other damages arising from the use of this app.

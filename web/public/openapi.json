@@ -26,11 +26,21 @@
                 "description": "Retrieve a paginated list of all exercises",
                 "parameters": [
                     {
+                        "name": "search",
+                        "in": "query",
+                        "schema": {
+                            "type": "string",
+                            "maxLength": 100
+                        },
+                        "description": "Finds exercises by name, muscle, body part or equipment, allowing for typos"
+                    },
+                    {
                         "name": "offset",
                         "in": "query",
                         "schema": {
                             "type": "integer",
-                            "default": 0
+                            "default": 0,
+                            "minimum": 0
                         },
                         "description": "Number of exercises to skip"
                     },
@@ -40,7 +50,8 @@
                         "schema": {
                             "type": "integer",
                             "default": 25,
-                            "maximum": 100
+                            "maximum": 100,
+                            "minimum": 1
                         },
                         "description": "Number of exercises to return (max 100)"
                     }
@@ -55,6 +66,9 @@
                                 }
                             }
                         }
+                    },
+                    "400": {
+                        "description": "A parameter is missing, too long or not a number"
                     }
                 }
             }
@@ -87,6 +101,9 @@
                     },
                     "404": {
                         "description": "Exercise not found"
+                    },
+                    "400": {
+                        "description": "A parameter is missing, too long or not a number"
                     }
                 }
             }
@@ -110,7 +127,8 @@
                         "in": "query",
                         "schema": {
                             "type": "integer",
-                            "default": 0
+                            "default": 0,
+                            "minimum": 0
                         }
                     },
                     {
@@ -119,7 +137,8 @@
                         "schema": {
                             "type": "integer",
                             "default": 25,
-                            "maximum": 100
+                            "maximum": 100,
+                            "minimum": 1
                         }
                     }
                 ],
@@ -133,6 +152,9 @@
                                 }
                             }
                         }
+                    },
+                    "400": {
+                        "description": "A parameter is missing, too long or not a number"
                     }
                 }
             }
@@ -156,7 +178,8 @@
                         "in": "query",
                         "schema": {
                             "type": "integer",
-                            "default": 0
+                            "default": 0,
+                            "minimum": 0
                         }
                     },
                     {
@@ -165,7 +188,8 @@
                         "schema": {
                             "type": "integer",
                             "default": 25,
-                            "maximum": 100
+                            "maximum": 100,
+                            "minimum": 1
                         }
                     }
                 ],
@@ -179,6 +203,9 @@
                                 }
                             }
                         }
+                    },
+                    "400": {
+                        "description": "A parameter is missing, too long or not a number"
                     }
                 }
             }
@@ -202,7 +229,8 @@
                         "in": "query",
                         "schema": {
                             "type": "integer",
-                            "default": 0
+                            "default": 0,
+                            "minimum": 0
                         }
                     },
                     {
@@ -211,7 +239,8 @@
                         "schema": {
                             "type": "integer",
                             "default": 25,
-                            "maximum": 100
+                            "maximum": 100,
+                            "minimum": 1
                         }
                     }
                 ],
@@ -225,6 +254,9 @@
                                 }
                             }
                         }
+                    },
+                    "400": {
+                        "description": "A parameter is missing, too long or not a number"
                     }
                 }
             }
@@ -286,7 +318,7 @@
         "/health": {
             "get": {
                 "summary": "Health Check",
-                "description": "Check API status and uptime",
+                "description": "Check that the API is up",
                 "responses": {
                     "200": {
                         "description": "API is healthy",
@@ -297,6 +329,17 @@
                                 }
                             }
                         }
+                    }
+                }
+            }
+        },
+        "/version": {
+            "get": {
+                "summary": "Get the data version",
+                "description": "Changes whenever the exercise data does, so a client knows when to download it again.",
+                "responses": {
+                    "200": {
+                        "description": "Successful response"
                     }
                 }
             }
@@ -497,20 +540,9 @@
                         "type": "string",
                         "example": "ok"
                     },
-                    "service": {
-                        "type": "string",
-                        "example": "GymBaazi API"
-                    },
-                    "version": {
-                        "type": "string",
-                        "example": "1.0.0"
-                    },
                     "timestamp": {
                         "type": "string",
                         "format": "date-time"
-                    },
-                    "uptime": {
-                        "type": "number"
                     }
                 }
             }

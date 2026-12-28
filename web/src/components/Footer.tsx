@@ -10,7 +10,7 @@ const Footer: React.FC = () => {
                     {/* Logo & Title - Left Aligned */}
                     <div className="flex flex-col gap-1 md:pl-12">
                         <Link to="/" className="flex items-center gap-4 group">
-                            <img src="/logo.png" alt="GymBaazi Logo" className="w-14 h-14 object-cover rounded-2xl shadow-sm transition-all duration-300" />
+                            <img src="/logo.webp" alt="" className="w-14 h-14 object-cover rounded-2xl shadow-sm transition-all duration-300" />
                             <span className="text-3xl font-bold text-light-text dark:text-dark-text transition-colors">GymBaazi</span>
                         </Link>
                         <p className="text-light-text/60 dark:text-dark-text/60 font-medium pl-[4.5rem] -mt-2">

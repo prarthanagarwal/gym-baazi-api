@@ -1,72 +1,46 @@
 {
-    "buildCommand": "cd web && npm install && npm run build",
+    "buildCommand": "cd web && npm ci && npm run build",
+    "devCommand": "cd web && npm run dev",
     "outputDirectory": "web/dist",
+    "functions": {
+        "api/**/*.js": {
+            "includeFiles": "exercisedb_data/*_api.json"
+        }
+    },
     "headers": [
         {
-            "source": "/api/(.*)",
+            "source": "/(.*)",
+            "headers": [
+                { "key": "X-Content-Type-Options", "value": "nosniff" },
+                { "key": "X-Frame-Options", "value": "DENY" },
+                { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+                { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+            ]
+        },
+        {
+            "source": "/((?!docs).*)",
             "headers": [
                 {
-                    "key": "Cache-Control",
-                    "value": "public, max-age=31536000, immutable"
-                },
-                {
-                    "key": "CDN-Cache-Control",
-                    "value": "public, max-age=31536000"
-                },
-                {
-                    "key": "Access-Control-Allow-Origin",
-                    "value": "*"
-                },
-                {
-                    "key": "Access-Control-Allow-Methods",
-                    "value": "GET, OPTIONS"
+                    "key": "Content-Security-Policy",
+                    "value": "default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'"
                 }
+            ]
+        },
+        {
+            "source": "/(assets|gifs)/(.*)",
+            "headers": [
+                { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
             ]
         },
         {
             "source": "/gifs/(.*)",
             "headers": [
-                {
-                    "key": "Cache-Control",
-                    "value": "public, max-age=31536000, immutable"
-                },
-                {
-                    "key": "CDN-Cache-Control",
-                    "value": "public, max-age=31536000"
-                },
-                {
-                    "key": "Access-Control-Allow-Origin",
-                    "value": "*"
-                }
-            ]
-        },
-        {
-            "source": "/docs",
-            "headers": [
-                {
-                    "key": "Cache-Control",
-                    "value": "public, max-age=86400"
-                }
+                { "key": "Access-Control-Allow-Origin", "value": "*" }
             ]
         }
     ],
     "rewrites": [
-        {
-            "source": "/docs",
-            "destination": "/docs.html"
-        },
-        {
-            "source": "/openapi.json",
-            "destination": "/openapi.json"
-        },
-        {
-            "source": "/gifs/:path*",
-            "destination": "/gifs/:path*"
-        },
-        {
-            "source": "/((?!api|gifs|docs|openapi.json|assets|favicon|logo.png).*)",
-            "destination": "/index.html"
-        }
-    ],
-    "devCommand": "cd web && npm run dev"
+        { "source": "/docs", "destination": "/docs.html" },
+        { "source": "/(terms|privacy|help|contact)", "destination": "/index.html" }
+    ]
 }

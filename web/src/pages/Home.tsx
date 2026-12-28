@@ -1,20 +1,11 @@
 import { Barbell, ShieldCheck, Barn, SquaresFour, CalendarBlank, Timer, DownloadSimple } from '@phosphor-icons/react';
 import { Carousel, Card } from "../components/ui/apple-cards-carousel";
 import { carouselData } from "../data";
-import Navbar from '../components/Navbar';
-import { useEffect } from 'react';
-import { scheduleImagePreload } from '../lib/image-preloader';
 
 export function AppleCardsCarouselDemo() {
     const cards = carouselData.map((card) => (
         <Card key={card.src} card={card} />
     ));
-
-    // Preload carousel images during browser idle time
-    useEffect(() => {
-        const imageSources = carouselData.map(card => card.src);
-        scheduleImagePreload(imageSources);
-    }, []);
 
     return (
         <div className="w-full h-full flex items-center justify-center bg-transparent">
@@ -26,8 +17,6 @@ export function AppleCardsCarouselDemo() {
 const Home: React.FC = () => {
     return (
         <div className="min-h-screen bg-transparent font-sans selection:bg-accent/30 text-light-text dark:text-dark-text overflow-x-hidden">
-            <Navbar />
-
             {/* Hero Section */}
             <section className="relative pt-32 pb-20 px-8 md:px-16 overflow-hidden min-h-screen flex items-center">
 
@@ -50,7 +39,7 @@ const Home: React.FC = () => {
                                 <a href="https://apps.apple.com/in/app/gymbaazi/id6756263491" target="_blank" rel="noopener noreferrer" className="hover:scale-105 transition-transform">
                                     <div className="flex w-56 h-16 bg-black text-white rounded-xl items-center justify-center shadow-lg">
                                         <div className="mr-3">
-                                            <svg viewBox="0 0 384 512" width="35" height="45">
+                                            <svg viewBox="0 0 384 512" width="35" height="45" aria-hidden="true">
                                                 <path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"></path>
                                             </svg>
                                         </div>
@@ -116,9 +105,9 @@ const Home: React.FC = () => {
                             <div className="w-14 h-14 rounded-2xl bg-[#33221A] text-[#f4eed9] flex items-center justify-center mb-6">
                                 <ShieldCheck size={32} />
                             </div>
-                            <h3 className="text-2xl font-bold mb-3">100% Private</h3>
+                            <h3 className="text-2xl font-bold mb-3">Private by Default</h3>
                             <p className="text-light-text/70 dark:text-dark-text/70 leading-relaxed">
-                                Your data lives on your device, not in the cloud. Total privacy, offline access, and zero tracking. Just you and your weights.
+                                Your workouts stay on your phone, with offline access and zero tracking. Only people who join the streak list are on it, with a name they pick and their streak.
                             </p>
                         </div>
 
@@ -172,7 +161,7 @@ const Home: React.FC = () => {
                         <a href="https://apps.apple.com/in/app/gymbaazi/id6756263491" target="_blank" rel="noopener noreferrer" className="inline-block hover:scale-105 transition-transform pt-2">
                             <div className="flex w-56 h-16 bg-black text-white rounded-xl items-center justify-center shadow-lg mx-auto">
                                 <div className="mr-3">
-                                    <svg viewBox="0 0 384 512" width="35" height="45">
+                                    <svg viewBox="0 0 384 512" width="35" height="45" aria-hidden="true">
                                         <path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"></path>
                                     </svg>
                                 </div>

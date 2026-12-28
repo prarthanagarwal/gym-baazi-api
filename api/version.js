@@ -1,39 +1,15 @@
-import fs from 'fs';
-import path from 'path';
-import crypto from 'crypto';
+import { dataset, endpoint } from './_lib/api.js';
 
-export default function handler(req, res) {
-    // CORS headers
-    res.setHeader('Access-Control-Allow-Origin', '*');
-    res.setHeader('Access-Control-Allow-Methods', 'GET, OPTIONS');
-    res.setHeader('Cache-Control', 'public, max-age=60, stale-while-revalidate=600');
-    res.setHeader('CDN-Cache-Control', 'public, max-age=60, stale-while-revalidate=600');
-    res.setHeader('Content-Type', 'application/json');
+// The app calls this at launch to decide whether its saved catalog is out of date.
+const loadedAt = new Date().toISOString();
 
-    if (req.method === 'OPTIONS') {
-        return res.status(200).end();
-    }
-
-    try {
-        const filePath = path.join(process.cwd(), 'exercisedb_data', 'all_exercises_api.json');
-        const stats = fs.statSync(filePath);
-        const fileContent = fs.readFileSync(filePath);
-        
-        // Generate MD5 hash as the version string
-        const hash = crypto.createHash('md5').update(fileContent).digest('hex');
-        const exercisesCount = JSON.parse(fileContent).data.length;
-
-        return res.status(200).json({
-            success: true,
-            version: hash,
-            lastModified: stats.mtime.toISOString(),
-            totalExercises: exercisesCount
-        });
-    } catch (error) {
-        console.error('Error fetching version:', error);
-        return res.status(500).json({
-            success: false,
-            error: 'Internal server error'
-        });
-    }
-}
+export default endpoint(() => {
+    const { body, hash } = dataset('exercises');
+    return {
+        success: true,
+        version: hash,
+        // App versions up to 1.9.7 fail to decode the response without this field.
+        lastModified: loadedAt,
+        totalExercises: body.data.length
+    };
+}, { maxAge: 60 });
