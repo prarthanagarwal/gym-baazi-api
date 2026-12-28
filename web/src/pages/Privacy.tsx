@@ -4,23 +4,33 @@ const Privacy: React.FC = () => {
     return (
         <div className="min-h-screen pt-32 pb-20 px-6 max-w-3xl mx-auto">
             <h1 className="text-3xl md:text-4xl font-bold mb-4">Privacy Policy</h1>
-            <p className="text-base text-light-text/60 dark:text-dark-text/60 mb-8">Last updated: 8th January, 2026</p>
+            <p className="text-base text-light-text/60 dark:text-dark-text/60 mb-8">Last updated: 28th December, 2026</p>
 
             <div className="space-y-8 text-light-text/80 dark:text-dark-text/80">
                 <section>
                     <h2 className="text-xl font-semibold mb-3 text-light-text dark:text-dark-text">Your Privacy Matters</h2>
                     <p className="leading-relaxed">
                         GymBaazi is designed with privacy at its core. We believe your workout data belongs to you and only you.
-                        Our app operates entirely offline with all data stored locally on your device.
+                        Your workouts are stored on your device, and the app works without a connection.
                     </p>
                 </section>
 
                 <section>
-                    <h2 className="text-xl font-semibold mb-3 text-light-text dark:text-dark-text">No Cloud, No Database</h2>
+                    <h2 className="text-xl font-semibold mb-3 text-light-text dark:text-dark-text">What Leaves Your Phone</h2>
                     <p className="leading-relaxed">
-                        GymBaazi does <strong>not</strong> use any cloud services or external databases. Your workout logs,
-                        personal records, routines, and settings are stored exclusively on your iPhone using Apple's secure
-                        on-device storage. We have no access to your data whatsoever.
+                        Your workout logs, personal records, routines, and settings are never uploaded. The streak list in
+                        Friends is optional. If you join it, the app publishes the name you pick for it, your current streak, and
+                        the time it was last updated, under a random ID, to a public database hosted by Apple iCloud. Anyone using
+                        the app can see them. If you are signed in to Game Center, your streak is also submitted there. We never
+                        publish the name in your profile. Leaving the list, or clearing everything in the app, deletes your entry.
+                    </p>
+                    <p className="mt-3 leading-relaxed">
+                        Before version 2.0 the app published this without asking. Version 2.0 deletes that entry the first time it
+                        opens, and publishes nothing until you join.
+                    </p>
+                    <p className="mt-3 leading-relaxed">
+                        If you report a name on the list, your mail app sends us that name, its random ID, and your email address.
+                        We use them only to deal with the report.
                     </p>
                 </section>
 
@@ -33,7 +43,7 @@ const Privacy: React.FC = () => {
                         <li><strong>Preferences:</strong> App settings like theme and notifications</li>
                     </ul>
                     <p className="mt-3 leading-relaxed">
-                        All of this stays on your device. We never transmit, collect, or analyze any of it.
+                        All of this stays on your device.
                     </p>
                 </section>
 
@@ -41,8 +51,8 @@ const Privacy: React.FC = () => {
                     <h2 className="text-xl font-semibold mb-3 text-light-text dark:text-dark-text">Exercise Library</h2>
                     <p className="leading-relaxed">
                         The app fetches exercise data (names, descriptions, and GIFs) from our own hosted servers to provide you
-                        with a comprehensive library. This is read-only data and does not involve sending any of your
-                        personal information. No third-party services are used.
+                        with a comprehensive library. Searching it happens on your device. Like any web request, these downloads
+                        reach our hosting providers, Vercel and Cloudflare, with your IP address.
                     </p>
                 </section>
 

@@ -1,4 +1,3 @@
-"use client";
 import React, { useState } from "react";
 import {
     CaretCircleLeft,
@@ -34,6 +33,7 @@ export const Carousel = ({ items }: CarouselProps) => {
             <button
                 className="absolute left-2 md:left-24 top-1/2 -translate-y-1/2 h-10 w-10 rounded-full flex items-center justify-center hover:scale-105 transition-transform pointer-events-auto z-50"
                 onClick={handlePrev}
+                aria-label="Previous screenshot"
             >
                 <CaretCircleLeft size={32} weight="duotone" />
             </button>
@@ -42,6 +42,7 @@ export const Carousel = ({ items }: CarouselProps) => {
             <button
                 className="absolute right-2 md:right-20 top-1/2 -translate-y-1/2 h-10 w-10 rounded-full flex items-center justify-center hover:scale-105 transition-transform pointer-events-auto z-50"
                 onClick={handleNext}
+                aria-label="Next screenshot"
             >
                 <CaretCircleRight size={32} weight="duotone" />
             </button>
@@ -88,6 +89,8 @@ export const Carousel = ({ items }: CarouselProps) => {
                     <button
                         key={"dot" + index}
                         onClick={() => setCurrentIndex(index)}
+                        aria-label={`Screenshot ${index + 1}`}
+                        aria-current={currentIndex === index}
                         className={cn(
                             "h-2 rounded-full transition-all duration-300",
                             currentIndex === index
@@ -110,42 +113,13 @@ export const Card = ({
         <div
             className="bg-transparent w-full h-full flex items-center justify-center pb-10"
         >
-            <BlurImage
+            <img
                 src={card.src}
-                alt={card.title}
-                width={350} // Approximate width to help layout, but CSS rules
+                alt={`${card.title} screen in the GymBaazi app`}
+                width={350}
                 height={800}
                 className="h-full w-auto object-contain rounded-[2rem] mx-auto"
             />
         </div>
-    );
-};
-
-export const BlurImage = ({
-    height,
-    width,
-    src,
-    className,
-    alt,
-    ...rest
-}: any) => {
-    const [isLoading, setLoading] = useState(true);
-    return (
-        <img
-            className={cn(
-                "transition duration-300",
-                isLoading ? "blur-sm" : "blur-0",
-                className
-            )}
-            onLoad={() => setLoading(false)}
-            src={src}
-            width={width}
-            height={height}
-            loading="lazy"
-            decoding="async"
-            blurDataURL={typeof src === "string" ? src : undefined}
-            alt={alt ? alt : "Background of a beautiful view"}
-            {...rest}
-        />
     );
 };

@@ -1,56 +1,34 @@
-# GymBaazi API - Public Repository
+# GymBaazi API and website
 
-🏋️ **Free, open-source exercise database API** with 1,324 exercises, GIFs, and comprehensive metadata.
+The exercise API behind the [GymBaazi](https://gymbaazi.app) iPhone app, and the app's website.
+It serves 1,500 exercises with muscles, equipment and instructions; 1,324 of them have a GIF.
 
-[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL%203.0-blue.svg)](LICENSE)
-[![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black)](https://vercel.com)
-
-## 🚀 Live API
-
-- **Base URL**: `https://gymbaazi.app/api`
-- **Documentation**: [https://gymbaazi.app/docs](https://gymbaazi.app/docs)
-- **Landing Page**: [https://gymbaazi.app](https://gymbaazi.app)
-
-## 📊 Stats
-
-- **1,324 Exercises** with animated GIFs
-- **81 Muscle Groups** cataloged
-- **10 Body Parts** categorized  
-- **54 Equipment Types** listed
-- **9 REST API Endpoints**
-- **0ms Cache Hit** (Cloudflare CDN)
-- **∞ Rate Limit** (unlimited requests)
-
-## ⚡ Quick Start
+- API: `https://gymbaazi.app/api`
+- Reference: [gymbaazi.app/docs](https://gymbaazi.app/docs)
 
 ```bash
-# Get all exercises (paginated)
-curl https://gymbaazi.app/api/exercises?limit=5
-
-# Get specific exercise
-curl https://gymbaazi.app/api/exercises/VPPtusI
-
-# Filter by muscle
-curl https://gymbaazi.app/api/exercises/muscle/biceps
-
-# Get all muscles
-curl https://gymbaazi.app/api/muscles
+curl "https://gymbaazi.app/api/exercises?search=bench%20press&limit=5"
+curl "https://gymbaazi.app/api/exercises/VPPtusI"
+curl "https://gymbaazi.app/api/exercises/muscle/biceps"
 ```
 
-## 🔧 API Endpoints
+## Work on it
 
-Full interactive documentation: **[gymbaazi.app/docs](https://gymbaazi.app/docs)**
+```bash
+npm ci && npm test            # API
+cd web && npm ci && npm run dev   # website
+```
 
-## 📜 License
+| Folder | What it holds |
+|---|---|
+| `api` | One Vercel function per endpoint; `_lib/api.js` holds what they share |
+| `exercisedb_data` | The exercise data |
+| `web` | The website, the GIFs and the API reference |
 
-This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**. See the [LICENSE](LICENSE) file for the full text.
+Bad input gets a `400`, and errors are never cached. There is no rate limit in the code: requests are
+limited, if at all, by the Cloudflare and Vercel settings.
 
-### Source Attribution
-- Exercise data and media sourced from [ExerciseDB](https://github.com/ExerciseDB/exercisedb-api) (AGPL-3.0).
-- This project is a production-ready fork and redistribution of the ExerciseDB dataset.
+## License
 
-**Note**: 176 exercises from the original dataset could not be downloaded (404 errors from source). This represents ~12% of the original 1,500 exercises. The remaining 1,324 exercises provide comprehensive coverage.
-
----
-
-Made with ❤️ for the fitness community
+[AGPL-3.0](LICENSE). Exercise data and media come from
+[ExerciseDB](https://github.com/ExerciseDB/exercisedb-api) (AGPL-3.0). 176 GIFs were missing at the source.

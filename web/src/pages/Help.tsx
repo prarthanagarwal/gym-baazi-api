@@ -47,6 +47,7 @@ const Help: React.FC = () => {
                                 onClick={copyToClipboard}
                                 className="p-4 bg-light-secondary dark:bg-dark-secondary rounded-2xl hover:bg-light-secondary/80 dark:hover:bg-dark-secondary/80 transition-colors text-light-text/70 dark:text-dark-text/70"
                                 title="Copy email"
+                                aria-label={copied ? "Email copied" : "Copy email"}
                             >
                                 {copied ? <Check size={24} className="text-green-500" /> : <Copy size={24} />}
                             </button>
